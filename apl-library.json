@@ -1,0 +1,20 @@
+{
+  "name": "vermin",
+  "package": "vermin",
+  "version": "1.0.0",
+  "title": "مكتبة vermin — مكتبة vermin للغة APL للغة APL",
+  "description": "مكتبة vermin للغة APL. كلمات عربية للغة APL تلف حزمة vermin.",
+  "entry": "vermin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vermin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vermin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vermin"
+}
