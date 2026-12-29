@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة vermin للغة APL
 
 مكتبة vermin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vermin`.
